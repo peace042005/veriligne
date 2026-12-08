@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% set s = import.synthese %}
+{% block titre %}Rapport #{{ import.id }} — VériLigne{% endblock %}
+{% block contenu %}
+<div class="barre-rapport">
+  <div>
+    <h1>Rapport #{{ import.id }}</h1>
+    <p class="meta">{{ import.nom_fichier }} · analysé le {{ import.date_analyse.replace('T', ' à ') }}</p>
+  </div>
+  <div class="actions">
+    <a class="bouton secondaire" href="{{ url_for('export_csv', import_id=import.id) }}">Exporter les anomalies (CSV)</a>
+    <a class="bouton" href="{{ url_for('export_xml', import_id=import.id) }}">Télécharger le XML corrigé</a>
+  </div>
+</div>
+
+<section class="indicateurs">
+  <div class="indicateur principal">
+    <span class="valeur">{{ s.qualite }} %</span>
+    <span class="libelle">pylônes sans erreur</span>
+  </div>
+  <div class="indicateur"><span class="valeur">{{ s.pylones }}</span><span class="libelle">pylônes · {{ s.lignes }} lignes</span></div>
+  <div class="indicateur erreur"><span class="valeur">{{ s.erreurs }}</span><span class="libelle">erreurs</span></div>
+  <div class="indicateur avertissement"><span class="valeur">{{ s.avertissements }}</span><span class="libelle">avertissements</span></div>
+  <div class="indicateur suspect"><span class="valeur">{{ s.suspects }}</span><span class="libelle">suspects (IA)</span></div>
+  <div class="indicateur"><span class="valeur">{{ s.suggestions }}</span><span class="libelle">corrections suggérées</span></div>
+</section>
+
+<section class="carte">
+  <h2>Qualité par ligne</h2>
+  <div class="lignes">
+  {% for l in s.par_ligne %}
+    <div class="ligne-qualite">
+      <div class="ligne-nom"><strong>{{ l.id }}</strong> {{ l.nom }} <span class="badge-kv">{{ l.tension }} kV</span></div>
+      <div class="jauge"><div class="jauge-remplie {% if l.qualite < 95 %}faible{% endif %}" style="width: {{ l.qualite }}%"></div></div>
+      <div class="ligne-chiffres">{{ l.qualite }} % · {{ l.anomalies }} anomalie{{ 's' if l.anomalies > 1 }}</div>
+    </div>
+  {% endfor %}
+  </div>
+</section>
+
+<section class="carte">
+  <div class="titre-filtres">
+    <h2>Anomalies détectées</h2>
+    <div class="filtres" role="group" aria-label="Filtrer par sévérité">
+      <button class="filtre actif" data-filtre="tous">Toutes ({{ anomalies|length }})</button>
+      <button class="filtre" data-filtre="erreur">Erreurs</button>
+      <button class="filtre" data-filtre="avertissement">Avertissements</button>
+      <button class="filtre" data-filtre="suspect">Suspects IA</button>
+    </div>
+  </div>
+  <table class="tableau" id="table-anomalies">
+    <thead><tr><th>Sévérité</th><th>Règle</th><th>Ligne</th><th>Objet</th><th>Détail</th><th>Suggestion</th></tr></thead>
+    <tbody>
+    {% for a in anomalies %}
+      <tr data-severite="{{ a.severite }}">
+        <td><span class="pastille {{ a.severite }}">{{ a.severite }}</span></td>
+        <td><code>{{ a.code }}</code> {{ a.libelle }}</td>
+        <td>{{ a.ligne_id }}</td>
+        <td>{{ a.objet }}{% if a.ligne_source %}<span class="source">l. {{ a.ligne_source }}</span>{% endif %}</td>
+        <td>{{ a.message }}</td>
+        <td>{% if a.valeur_suggeree %}<span class="suggestion">{{ a.champ }} = {{ a.valeur_suggeree }}</span>{% else %}—{% endif %}</td>
+      </tr>
+    {% else %}
+      <tr><td colspan="6">Aucune anomalie : les données sont conformes.</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section class="carte">
+  <h2>Validation XSD <span class="compteur">{{ erreurs_xsd|length }}</span></h2>
+  {% if erreurs_xsd %}
+    <ul class="liste-xsd">
+    {% for e in erreurs_xsd %}<li><span class="source">l. {{ e.ligne }}</span> {{ e.message }}</li>{% endfor %}
+    </ul>
+  {% else %}
+    <p>Le fichier respecte le schéma <code>lignes.xsd</code>.</p>
+  {% endif %}
+</section>
+
+<script>
+  document.querySelectorAll('.filtre').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.filtre').forEach(x => x.classList.remove('actif'));
+    b.classList.add('actif');
+    const f = b.dataset.filtre;
+    document.querySelectorAll('#table-anomalies tbody tr[data-severite]').forEach(tr => {
+      tr.hidden = f !== 'tous' && tr.dataset.severite !== f;
+    });
+  }));
+</script>
+{% endblock %}

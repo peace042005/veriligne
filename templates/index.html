@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block contenu %}
+<section class="carte intro">
+  <h1>Analyser un fichier XML</h1>
+  <p>VériLigne valide le fichier avec un schéma XSD, applique des règles métier
+     (champs manquants, doublons, cohérence GPS, contrôles en retard…), repère les valeurs
+     atypiques avec un modèle d'IA et propose des corrections traçables.</p>
+
+  <form action="{{ url_for('lancer_analyse') }}" method="post" enctype="multipart/form-data" class="formulaire">
+    <label class="depot">
+      <input type="file" name="fichier" accept=".xml" id="fichier">
+      <span id="nom-fichier">Déposer ou choisir un fichier .xml</span>
+    </label>
+    <button type="submit" class="bouton">Analyser</button>
+  </form>
+  <form action="{{ url_for('lancer_analyse') }}" method="post">
+    <input type="hidden" name="exemple" value="1">
+    <button type="submit" class="lien">ou essayer avec le jeu de données d'exemple (5 lignes, 196 pylônes)</button>
+  </form>
+</section>
+
+{% if imports %}
+<section class="carte">
+  <h2>Analyses précédentes</h2>
+  <table class="tableau">
+    <thead><tr><th>N°</th><th>Fichier</th><th>Date</th><th>Anomalies</th><th>Écarts XSD</th><th>Qualité</th></tr></thead>
+    <tbody>
+    {% for i in imports %}
+      <tr>
+        <td><a href="{{ url_for('rapport', import_id=i.id) }}">#{{ i.id }}</a></td>
+        <td>{{ i.nom_fichier }}</td>
+        <td>{{ i.date_analyse.replace('T', ' ') }}</td>
+        <td>{{ i.nb_anomalies }}</td>
+        <td>{{ i.nb_erreurs_xsd }}</td>
+        <td>{{ i.qualite }} %</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endif %}
+<script>
+  document.getElementById('fichier').addEventListener('change', e => {
+    const f = e.target.files[0];
+    document.getElementById('nom-fichier').textContent = f ? f.name : 'Déposer ou choisir un fichier .xml';
+  });
+</script>
+{% endblock %}

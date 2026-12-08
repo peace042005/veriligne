@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titre %}VériLigne{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="entete">
+    <a href="{{ url_for('accueil') }}" class="logo">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+        <path d="M12 2 6 22h2.2l1.1-4h5.4l1.1 4H18L12 2Zm-2.1 13L12 7.3 14.1 15H9.9Z" fill="currentColor"/>
+        <path d="M3 8h18" stroke="currentColor" stroke-width="1.6"/>
+      </svg>
+      VériLigne
+    </a>
+    <span class="sous-titre">Contrôle qualité des données patrimoniales de lignes aériennes</span>
+  </header>
+  <main class="contenu">
+    {% with messages = get_flashed_messages() %}
+      {% for m in messages %}<div class="alerte">{{ m }}</div>{% endfor %}
+    {% endwith %}
+    {% block contenu %}{% endblock %}
+  </main>
+  <footer class="pied">Projet personnel — données fictives générées pour la démonstration.</footer>
+</body>
+</html>

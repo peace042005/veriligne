@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Schéma XSD des données patrimoniales de lignes aériennes (format fictif VériLigne).
+  Il vérifie la STRUCTURE et les TYPES ; la cohérence métier est contrôlée par veriligne/regles.py.
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+  <xs:simpleType name="IdLigne">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="L-[A-Z]{3}-[0-9]{3}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="IdPylone">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="P-[0-9]{3}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="Tension">
+    <xs:restriction base="xs:integer">
+      <xs:enumeration value="63"/>
+      <xs:enumeration value="90"/>
+      <xs:enumeration value="150"/>
+      <xs:enumeration value="225"/>
+      <xs:enumeration value="400"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="Etat">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="bon"/>
+      <xs:enumeration value="moyen"/>
+      <xs:enumeration value="degrade"/>
+      <xs:enumeration value="critique"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="TypePylone">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="treillis"/>
+      <xs:enumeration value="tubulaire"/>
+      <xs:enumeration value="ancrage"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:complexType name="Mesure">
+    <xs:simpleContent>
+      <xs:extension base="xs:decimal">
+        <xs:attribute name="unite" type="xs:string" fixed="m"/>
+        <xs:attribute name="source" type="xs:string"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <xs:complexType name="Position">
+    <xs:attribute name="lat" type="xs:decimal" use="required"/>
+    <xs:attribute name="lon" type="xs:decimal" use="required"/>
+    <xs:attribute name="source" type="xs:string"/>
+  </xs:complexType>
+
+  <xs:complexType name="Pylone">
+    <xs:sequence>
+      <xs:element name="hauteur" type="Mesure"/>
+      <xs:element name="position" type="Position"/>
+      <xs:element name="anneePose" type="xs:gYear"/>
+      <xs:element name="etat" type="Etat"/>
+      <xs:element name="dernierControle" type="xs:date" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="IdPylone" use="required"/>
+    <xs:attribute name="type" type="TypePylone" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="Portee">
+    <xs:sequence>
+      <xs:element name="longueur" type="Mesure"/>
+      <xs:element name="conducteur" type="xs:string"/>
+    </xs:sequence>
+    <xs:attribute name="de" type="IdPylone" use="required"/>
+    <xs:attribute name="a" type="IdPylone" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="Ligne">
+    <xs:sequence>
+      <xs:element name="miseEnService" type="xs:gYear"/>
+      <xs:element name="pylones">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="pylone" type="Pylone" maxOccurs="unbounded"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="portees">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="portee" type="Portee" minOccurs="0" maxOccurs="unbounded"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+    <xs:attribute name="id" type="IdLigne" use="required"/>
+    <xs:attribute name="nom" type="xs:string" use="required"/>
+    <xs:attribute name="tension" type="Tension" use="required"/>
+  </xs:complexType>
+
+  <xs:element name="reseau">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="ligne" type="Ligne" maxOccurs="unbounded"/>
+      </xs:sequence>
+      <xs:attribute name="dateExport" type="xs:date" use="required"/>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,2172 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reseau dateExport="2026-12-01">
+  <ligne id="L-LYO-001" nom="Lyon Sud - Vénissieux" tension="225">
+    <miseEnService>1978</miseEnService>
+    <pylones>
+      <pylone id="P-001" type="ancrage">
+        <hauteur unite="m">34.7</hauteur>
+        <position lat="45.71200" lon="4.84200"/>
+        <anneePose>1978</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2024-04-06</dernierControle>
+      </pylone>
+      <pylone id="P-002" type="treillis">
+        <hauteur unite="m">44.8</hauteur>
+        <position lat="45.71105" lon="4.84584"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-10-03</dernierControle>
+      </pylone>
+      <pylone id="P-003" type="tubulaire">
+        <hauteur unite="m">37.9</hauteur>
+        <position lat="45.71025" lon="4.84956"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-08-08</dernierControle>
+      </pylone>
+      <pylone id="P-004" type="treillis">
+        <hauteur unite="m">32.1</hauteur>
+        <position lat="45.70881" lon="4.85372"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-10-16</dernierControle>
+      </pylone>
+      <pylone id="P-005" type="tubulaire">
+        <hauteur unite="m">34.6</hauteur>
+        <position lat="45.70805" lon="4.85780"/>
+        <anneePose>1978</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2025-08-31</dernierControle>
+      </pylone>
+      <pylone id="P-006" type="treillis">
+        <hauteur unite="m">40.3</hauteur>
+        <position lat="45.70706" lon="4.86260"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-03-07</dernierControle>
+      </pylone>
+      <pylone id="P-007" type="treillis">
+        <position lat="45.70623" lon="4.86766"/>
+        <anneePose>1980</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2025-12-21</dernierControle>
+      </pylone>
+      <pylone id="P-008" type="ancrage">
+        <hauteur unite="m">40.0</hauteur>
+        <position lat="45.70519" lon="4.87257"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-03-26</dernierControle>
+      </pylone>
+      <pylone id="P-009" type="treillis">
+        <hauteur unite="m">39.8</hauteur>
+        <position lat="45.70395" lon="4.87655"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-05-16</dernierControle>
+      </pylone>
+      <pylone id="P-010" type="treillis">
+        <hauteur unite="m">38.0</hauteur>
+        <position lat="45.70223" lon="4.88166"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-04-11</dernierControle>
+      </pylone>
+      <pylone id="P-011" type="tubulaire">
+        <hauteur unite="m">45.0</hauteur>
+        <position lat="45.70135" lon="4.88617"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-10-11</dernierControle>
+      </pylone>
+      <pylone id="P-012" type="tubulaire">
+        <hauteur unite="m">30.7</hauteur>
+        <position lat="45.70025" lon="4.89121"/>
+        <anneePose>2006</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2023-12-07</dernierControle>
+      </pylone>
+      <pylone id="P-013" type="treillis">
+        <hauteur unite="m">41.5</hauteur>
+        <position lat="45.69940" lon="4.89558"/>
+        <anneePose>2007</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-05-31</dernierControle>
+      </pylone>
+      <pylone id="P-014" type="ancrage">
+        <hauteur unite="m">32.9</hauteur>
+        <position lat="45.69856" lon="4.90016"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-05-13</dernierControle>
+      </pylone>
+      <pylone id="P-015" type="treillis">
+        <hauteur unite="m">385.0</hauteur>
+        <position lat="45.69740" lon="4.90529"/>
+        <anneePose>1978</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2023-12-08</dernierControle>
+      </pylone>
+      <pylone id="P-016" type="treillis">
+        <hauteur unite="m">42.9</hauteur>
+        <position lat="45.69632" lon="4.91035"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-03-10</dernierControle>
+      </pylone>
+      <pylone id="P-017" type="tubulaire">
+        <hauteur unite="m">44.5</hauteur>
+        <position lat="45.69474" lon="4.91535"/>
+        <anneePose>1978</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2023-02-08</dernierControle>
+      </pylone>
+      <pylone id="P-018" type="tubulaire">
+        <hauteur unite="m">44.4</hauteur>
+        <position lat="45.69305" lon="4.92036"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-12-09</dernierControle>
+      </pylone>
+      <pylone id="P-019" type="treillis">
+        <hauteur unite="m">42.7</hauteur>
+        <position lat="45.69212" lon="4.92411"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-02-12</dernierControle>
+      </pylone>
+      <pylone id="P-020" type="treillis">
+        <hauteur unite="m">40.5</hauteur>
+        <position lat="45.69116" lon="4.92879"/>
+        <anneePose>1978</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2023-07-29</dernierControle>
+      </pylone>
+      <pylone id="P-021" type="treillis">
+        <hauteur unite="m">31.2</hauteur>
+        <position lat="45.68987" lon="4.93428"/>
+        <anneePose>1987</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2023-05-12</dernierControle>
+      </pylone>
+      <pylone id="P-022" type="treillis">
+        <hauteur unite="m">39.8</hauteur>
+        <position lat="45.68845" lon="4.93880"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-01-22</dernierControle>
+      </pylone>
+      <pylone id="P-023" type="treillis">
+        <hauteur unite="m">30.9</hauteur>
+        <position lat="45.68775" lon="4.94308"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-03-01</dernierControle>
+      </pylone>
+      <pylone id="P-024" type="tubulaire">
+        <hauteur unite="m">42.5</hauteur>
+        <position lat="45.68635" lon="4.94810"/>
+        <anneePose>1987</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-09-26</dernierControle>
+      </pylone>
+      <pylone id="P-025" type="treillis">
+        <hauteur unite="m">40.7</hauteur>
+        <position lat="45.68508" lon="4.95308"/>
+        <anneePose>1978</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2022-08-05</dernierControle>
+      </pylone>
+      <pylone id="P-026" type="treillis">
+        <hauteur unite="m">41.6</hauteur>
+        <position lat="45.68432" lon="4.95693"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-05-14</dernierControle>
+      </pylone>
+      <pylone id="P-027" type="treillis">
+        <hauteur unite="m">36.9</hauteur>
+        <position lat="45.68353" lon="4.96069"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-08-29</dernierControle>
+      </pylone>
+      <pylone id="P-028" type="tubulaire">
+        <hauteur unite="m">33.1</hauteur>
+        <position lat="45.68231" lon="4.96546"/>
+        <anneePose>1978</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2024-10-06</dernierControle>
+      </pylone>
+      <pylone id="P-029" type="treillis">
+        <hauteur unite="m">40.0</hauteur>
+        <position lat="45.68170" lon="4.96940"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-04-07</dernierControle>
+      </pylone>
+      <pylone id="P-030" type="ancrage">
+        <hauteur unite="m">43.7</hauteur>
+        <position lat="45.68038" lon="4.97411"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-01-24</dernierControle>
+      </pylone>
+      <pylone id="P-031" type="treillis">
+        <hauteur unite="m">41.4</hauteur>
+        <position lat="45.67972" lon="4.97852"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-04-30</dernierControle>
+      </pylone>
+      <pylone id="P-032" type="treillis">
+        <hauteur unite="m">34.5</hauteur>
+        <position lat="45.67869" lon="4.98215"/>
+        <anneePose>1978</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2024-06-30</dernierControle>
+      </pylone>
+      <pylone id="P-033" type="treillis">
+        <hauteur unite="m">34.7</hauteur>
+        <position lat="45.67746" lon="4.98692"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-09-05</dernierControle>
+      </pylone>
+      <pylone id="P-034" type="treillis">
+        <hauteur unite="m">35.9</hauteur>
+        <position lat="45.67603" lon="4.99130"/>
+        <anneePose>1978</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2022-10-10</dernierControle>
+      </pylone>
+      <pylone id="P-035" type="treillis">
+        <hauteur unite="m">43.8</hauteur>
+        <position lat="45.67461" lon="4.99560"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-09-08</dernierControle>
+      </pylone>
+      <pylone id="P-036" type="treillis">
+        <hauteur unite="m">42.1</hauteur>
+        <position lat="45.67378" lon="5.00004"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-03-20</dernierControle>
+      </pylone>
+      <pylone id="P-037" type="ancrage">
+        <hauteur unite="m">40.0</hauteur>
+        <position lat="45.67287" lon="5.00464"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-11-01</dernierControle>
+      </pylone>
+      <pylone id="P-038" type="tubulaire">
+        <hauteur unite="m">39.4</hauteur>
+        <position lat="45.67179" lon="5.00823"/>
+        <anneePose>1978</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2024-09-14</dernierControle>
+      </pylone>
+      <pylone id="P-039" type="treillis">
+        <hauteur unite="m">37.5</hauteur>
+        <position lat="45.67064" lon="5.01227"/>
+        <anneePose>1978</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2025-10-31</dernierControle>
+      </pylone>
+      <pylone id="P-040" type="tubulaire">
+        <hauteur unite="m">40.4</hauteur>
+        <position lat="45.66977" lon="5.01711"/>
+        <anneePose>1978</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2024-09-18</dernierControle>
+      </pylone>
+      <pylone id="P-041" type="treillis">
+        <hauteur unite="m">43.9</hauteur>
+        <position lat="45.66855" lon="5.02132"/>
+        <anneePose>1978</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-08-31</dernierControle>
+      </pylone>
+      <pylone id="P-042" type="ancrage">
+        <hauteur unite="m">38.2</hauteur>
+        <position lat="45.66730" lon="5.02524"/>
+        <anneePose>1978</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2026-07-31</dernierControle>
+      </pylone>
+    </pylones>
+    <portees>
+      <portee de="P-001" a="P-002">
+        <longueur unite="m">316</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-002" a="P-003">
+        <longueur unite="m">302</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-003" a="P-004">
+        <longueur unite="m">363</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-004" a="P-005">
+        <longueur unite="m">329</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-005" a="P-006">
+        <longueur unite="m">392</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-006" a="P-007">
+        <longueur unite="m">406</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-007" a="P-008">
+        <longueur unite="m">402</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-008" a="P-009">
+        <longueur unite="m">340</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-009" a="P-010">
+        <longueur unite="m">445</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-010" a="P-011">
+        <longueur unite="m">362</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-011" a="P-012">
+        <longueur unite="m">411</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-012" a="P-013">
+        <longueur unite="m">354</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-013" a="P-014">
+        <longueur unite="m">367</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-014" a="P-015">
+        <longueur unite="m">419</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-015" a="P-016">
+        <longueur unite="m">413</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-016" a="P-017">
+        <longueur unite="m">425</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-017" a="P-018">
+        <longueur unite="m">436</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-018" a="P-019">
+        <longueur unite="m">310</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-019" a="P-020">
+        <longueur unite="m">376</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-020" a="P-021">
+        <longueur unite="m">451</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-021" a="P-022">
+        <longueur unite="m">385</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-022" a="P-023">
+        <longueur unite="m">344</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-023" a="P-024">
+        <longueur unite="m">424</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-024" a="P-025">
+        <longueur unite="m">410</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-025" a="P-026">
+        <longueur unite="m">311</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-026" a="P-027">
+        <longueur unite="m">308</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-027" a="P-028">
+        <longueur unite="m">397</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-028" a="P-029">
+        <longueur unite="m">316</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-029" a="P-030">
+        <longueur unite="m">394</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-030" a="P-031">
+        <longueur unite="m">352</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-031" a="P-032">
+        <longueur unite="m">304</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-032" a="P-033">
+        <longueur unite="m">395</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-033" a="P-034">
+        <longueur unite="m">376</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-034" a="P-035">
+        <longueur unite="m">366</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-035" a="P-036">
+        <longueur unite="m">357</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-036" a="P-037">
+        <longueur unite="m">372</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-037" a="P-038">
+        <longueur unite="m">302</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-038" a="P-039">
+        <longueur unite="m">336</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-039" a="P-040">
+        <longueur unite="m">384</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-040" a="P-041">
+        <longueur unite="m">353</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-041" a="P-042">
+        <longueur unite="m">335</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+    </portees>
+  </ligne>
+  <ligne id="L-LYO-002" nom="Saint-Priest - Chassieu" tension="63">
+    <miseEnService>1969</miseEnService>
+    <pylones>
+      <pylone id="P-001" type="ancrage">
+        <hauteur unite="m">23.1</hauteur>
+        <position lat="45.70000" lon="4.94000"/>
+        <anneePose>1969</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-09-07</dernierControle>
+      </pylone>
+      <pylone id="P-002" type="treillis">
+        <hauteur unite="m">21.9</hauteur>
+        <position lat="45.70199" lon="4.94140"/>
+        <anneePose>1969</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-03-29</dernierControle>
+      </pylone>
+      <pylone id="P-003" type="ancrage">
+        <hauteur unite="m">25.1</hauteur>
+        <position lat="45.70450" lon="4.94272"/>
+        <anneePose>1969</anneePose>
+        <etat>critique</etat>
+        <dernierControle>2022-09-17</dernierControle>
+      </pylone>
+      <pylone id="P-004" type="tubulaire">
+        <hauteur unite="m">24.1</hauteur>
+        <position lat="45.70706" lon="4.94366"/>
+        <anneePose>2003</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2022-02-26</dernierControle>
+      </pylone>
+      <pylone id="P-005" type="treillis">
+        <hauteur unite="m">21.3</hauteur>
+        <position lat="45.70943" lon="4.94466"/>
+        <anneePose>2002</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-01-17</dernierControle>
+      </pylone>
+      <pylone id="P-006" type="treillis">
+        <hauteur unite="m">27.4</hauteur>
+        <position lat="45.71123" lon="4.94543"/>
+        <anneePose>1969</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2023-01-09</dernierControle>
+      </pylone>
+      <pylone id="P-007" type="treillis">
+        <hauteur unite="m">26.9</hauteur>
+        <position lat="45.71277" lon="4.94647"/>
+        <anneePose>1969</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-07-31</dernierControle>
+      </pylone>
+      <pylone id="P-008" type="tubulaire">
+        <hauteur unite="m">20.5</hauteur>
+        <position lat="45.71452" lon="4.94725"/>
+        <anneePose>1969</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2023-06-05</dernierControle>
+      </pylone>
+      <pylone id="P-009" type="tubulaire">
+        <hauteur unite="m">27.4</hauteur>
+        <position lat="45.71691" lon="4.94896"/>
+        <anneePose>1969</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2023-01-17</dernierControle>
+      </pylone>
+      <pylone id="P-010" type="treillis">
+        <hauteur unite="m">22.4</hauteur>
+        <position lat="45.71887" lon="4.94987"/>
+        <anneePose>1969</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-08-12</dernierControle>
+      </pylone>
+      <pylone id="P-011" type="treillis">
+        <hauteur unite="m">21.1</hauteur>
+        <position lat="45.72095" lon="4.95079"/>
+        <anneePose>1969</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2025-05-27</dernierControle>
+      </pylone>
+      <pylone id="P-012" type="ancrage">
+        <hauteur unite="m">26.4</hauteur>
+        <position lat="45.72309" lon="4.95200"/>
+        <anneePose>1969</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2024-01-19</dernierControle>
+      </pylone>
+      <pylone id="P-013" type="tubulaire">
+        <hauteur unite="m">22.5</hauteur>
+        <position lat="45.72523" lon="4.95334"/>
+        <anneePose>1969</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-08-14</dernierControle>
+      </pylone>
+      <pylone id="P-014" type="tubulaire">
+        <hauteur unite="m">25.5</hauteur>
+        <position lat="45.72769" lon="4.95479"/>
+        <anneePose>1969</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-11-06</dernierControle>
+      </pylone>
+      <pylone id="P-015" type="treillis">
+        <hauteur unite="m">24.8</hauteur>
+        <position lat="45.72974" lon="4.95588"/>
+        <anneePose>1969</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-12-06</dernierControle>
+      </pylone>
+      <pylone id="P-016" type="ancrage">
+        <hauteur unite="m">24.3</hauteur>
+        <position lat="45.73124" lon="4.95682"/>
+        <anneePose>1969</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2022-08-25</dernierControle>
+      </pylone>
+      <pylone id="P-017" type="treillis">
+        <hauteur unite="m">21.1</hauteur>
+        <position lat="45.73336" lon="4.95810"/>
+        <anneePose>1969</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2025-10-07</dernierControle>
+      </pylone>
+      <pylone id="P-018" type="treillis">
+        <hauteur unite="m">24.5</hauteur>
+        <position lat="45.73499" lon="4.95907"/>
+        <anneePose>1969</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2022-01-29</dernierControle>
+      </pylone>
+      <pylone id="P-019" type="treillis">
+        <hauteur unite="m">24.1</hauteur>
+        <position lat="45.73672" lon="4.95982"/>
+        <anneePose>1969</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2026-05-05</dernierControle>
+      </pylone>
+      <pylone id="P-020" type="treillis">
+        <hauteur unite="m">25.9</hauteur>
+        <position lat="45.73840" lon="4.96058"/>
+        <anneePose>1988</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2022-05-30</dernierControle>
+      </pylone>
+      <pylone id="P-020" type="treillis">
+        <hauteur unite="m">24.2</hauteur>
+        <position lat="45.74065" lon="4.96155"/>
+        <anneePose>1969</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2023-05-26</dernierControle>
+      </pylone>
+      <pylone id="P-022" type="treillis">
+        <hauteur unite="m">22.9</hauteur>
+        <position lat="45.74244" lon="4.96213"/>
+        <anneePose>1969</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2024-11-05</dernierControle>
+      </pylone>
+      <pylone id="P-023" type="treillis">
+        <hauteur unite="m">21.8</hauteur>
+        <position lat="45.74465" lon="4.96338"/>
+        <anneePose>1969</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-07-24</dernierControle>
+      </pylone>
+      <pylone id="P-024" type="tubulaire">
+        <hauteur unite="m">25.0</hauteur>
+        <position lat="45.74638" lon="4.96446"/>
+        <anneePose>1969</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-12-07</dernierControle>
+      </pylone>
+      <pylone id="P-025" type="tubulaire">
+        <hauteur unite="m">26.2</hauteur>
+        <position lat="45.74799" lon="4.96500"/>
+        <anneePose>2007</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-02-08</dernierControle>
+      </pylone>
+      <pylone id="P-026" type="treillis">
+        <hauteur unite="m">22.0</hauteur>
+        <position lat="45.75038" lon="4.96660"/>
+        <anneePose>1969</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2024-09-20</dernierControle>
+      </pylone>
+      <pylone id="P-027" type="tubulaire">
+        <hauteur unite="m">20.5</hauteur>
+        <position lat="45.75206" lon="4.96742"/>
+        <anneePose>1969</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2025-05-28</dernierControle>
+      </pylone>
+      <pylone id="P-028" type="treillis">
+        <hauteur unite="m">24.5</hauteur>
+        <position lat="45.75392" lon="4.96824"/>
+        <anneePose>1990</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2022-08-14</dernierControle>
+      </pylone>
+      <pylone id="P-029" type="treillis">
+        <hauteur unite="m">26.1</hauteur>
+        <position lat="45.75593" lon="4.96941"/>
+        <anneePose>1969</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2024-03-17</dernierControle>
+      </pylone>
+      <pylone id="P-030" type="treillis">
+        <hauteur unite="m">57.0</hauteur>
+        <position lat="45.75833" lon="4.97054"/>
+        <anneePose>1969</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2025-11-23</dernierControle>
+      </pylone>
+      <pylone id="P-031" type="treillis">
+        <hauteur unite="m">22.3</hauteur>
+        <position lat="45.76084" lon="4.97139"/>
+        <anneePose>1969</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-04-29</dernierControle>
+      </pylone>
+      <pylone id="P-032" type="treillis">
+        <hauteur unite="m">22.4</hauteur>
+        <position lat="45.76329" lon="4.97265"/>
+        <anneePose>2001</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2025-04-01</dernierControle>
+      </pylone>
+      <pylone id="P-033" type="treillis">
+        <hauteur unite="m">24.4</hauteur>
+        <position lat="45.76572" lon="4.97388"/>
+        <anneePose>1969</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-07-06</dernierControle>
+      </pylone>
+      <pylone id="P-034" type="treillis">
+        <hauteur unite="m">24.3</hauteur>
+        <position lat="45.76759" lon="4.97465"/>
+        <anneePose>1969</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-08-03</dernierControle>
+      </pylone>
+      <pylone id="P-035" type="treillis">
+        <hauteur unite="m">20.1</hauteur>
+        <position lat="45.77007" lon="4.97603"/>
+        <anneePose>1969</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-03-17</dernierControle>
+      </pylone>
+      <pylone id="P-036" type="tubulaire">
+        <hauteur unite="m">27.8</hauteur>
+        <position lat="45.77191" lon="4.97736"/>
+        <anneePose>1969</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-06-11</dernierControle>
+      </pylone>
+      <pylone id="P-037" type="treillis">
+        <hauteur unite="m">20.9</hauteur>
+        <position lat="45.77442" lon="4.97822"/>
+        <anneePose>1988</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2025-07-11</dernierControle>
+      </pylone>
+      <pylone id="P-038" type="ancrage">
+        <hauteur unite="m">20.7</hauteur>
+        <position lat="45.77625" lon="4.97928"/>
+        <anneePose>1969</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2025-07-05</dernierControle>
+      </pylone>
+    </pylones>
+    <portees>
+      <portee de="P-001" a="P-002">
+        <longueur unite="m">246</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-002" a="P-003">
+        <longueur unite="m">299</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-003" a="P-004">
+        <longueur unite="m">296</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-004" a="P-005">
+        <longueur unite="m">274</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-005" a="P-006">
+        <longueur unite="m">211</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-006" a="P-007">
+        <longueur unite="m">188</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-007" a="P-008">
+        <longueur unite="m">204</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-008" a="P-009">
+        <longueur unite="m">296</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-009" a="P-010">
+        <longueur unite="m">228</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-010" a="P-011">
+        <longueur unite="m">241</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-011" a="P-012">
+        <longueur unite="m">256</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-012" a="P-013">
+        <longueur unite="m">257</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-013" a="P-014">
+        <longueur unite="m">295</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-014" a="P-015">
+        <longueur unite="m">243</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-015" a="P-016">
+        <longueur unite="m">182</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-016" a="P-017">
+        <longueur unite="m">256</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-017" a="P-018">
+        <longueur unite="m">196</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-018" a="P-019">
+        <longueur unite="m">201</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-019" a="P-020">
+        <longueur unite="m">198</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-020" a="P-021">
+        <longueur unite="m">260</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-021" a="P-022">
+        <longueur unite="m">203</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-022" a="P-023">
+        <longueur unite="m">263</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-023" a="P-024">
+        <longueur unite="m">211</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-024" a="P-025">
+        <longueur unite="m">184</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-025" a="P-026">
+        <longueur unite="m">296</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-026" a="P-027">
+        <longueur unite="m">195</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-027" a="P-028">
+        <longueur unite="m">216</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-028" a="P-029">
+        <longueur unite="m">242</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-029" a="P-030">
+        <longueur unite="m">278</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-030" a="P-031">
+        <longueur unite="m">290</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-031" a="P-032">
+        <longueur unite="m">291</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-032" a="P-033">
+        <longueur unite="m">286</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-033" a="P-034">
+        <longueur unite="m">216</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-034" a="P-035">
+        <longueur unite="m">295</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-035" a="P-036">
+        <longueur unite="m">227</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-036" a="P-037">
+        <longueur unite="m">290</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+      <portee de="P-037" a="P-999">
+        <longueur unite="m">217</longueur>
+        <conducteur>ALMELEC 148</conducteur>
+      </portee>
+    </portees>
+  </ligne>
+  <ligne id="L-GRE-001" nom="Grenoble Nord - Voreppe" tension="400">
+    <miseEnService>1985</miseEnService>
+    <pylones>
+      <pylone id="P-001" type="ancrage">
+        <hauteur unite="m">59.6</hauteur>
+        <position lat="45.21500" lon="5.69000"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-03-15</dernierControle>
+      </pylone>
+      <pylone id="P-002" type="ancrage">
+        <hauteur unite="m">55.6</hauteur>
+        <position lat="45.21685" lon="5.68464"/>
+        <anneePose>1985</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2024-10-30</dernierControle>
+      </pylone>
+      <pylone id="P-003" type="treillis">
+        <hauteur unite="m">45.4</hauteur>
+        <position lat="45.21866" lon="5.67877"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-08-25</dernierControle>
+      </pylone>
+      <pylone id="P-004" type="tubulaire">
+        <hauteur unite="m">57.5</hauteur>
+        <position lat="45.22012" lon="5.67433"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-01-13</dernierControle>
+      </pylone>
+      <pylone id="P-005" type="treillis">
+        <hauteur unite="m">61.3</hauteur>
+        <position lat="45.22295" lon="5.66895"/>
+        <anneePose>1985</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2025-11-06</dernierControle>
+      </pylone>
+      <pylone id="P-006" type="treillis">
+        <hauteur unite="m">51.7</hauteur>
+        <position lat="45.22482" lon="5.66451"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-11-26</dernierControle>
+      </pylone>
+      <pylone id="P-007" type="tubulaire">
+        <hauteur unite="m">54.2</hauteur>
+        <position lat="45.22638" lon="5.66017"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-10-12</dernierControle>
+      </pylone>
+      <pylone id="P-008" type="ancrage">
+        <hauteur unite="m">60.9</hauteur>
+        <position lat="45.22886" lon="5.65442"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-01-26</dernierControle>
+      </pylone>
+      <pylone id="P-009" type="treillis">
+        <hauteur unite="m">57.0</hauteur>
+        <position lat="45.23127" lon="5.64912"/>
+        <anneePose>1985</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2024-05-14</dernierControle>
+      </pylone>
+      <pylone id="P-010" type="treillis">
+        <hauteur unite="m">50.2</hauteur>
+        <position lat="45.23301" lon="5.64381"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-03-03</dernierControle>
+      </pylone>
+      <pylone id="P-011" type="tubulaire">
+        <hauteur unite="m">59.6</hauteur>
+        <position lat="45.23533" lon="5.63791"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-10-21</dernierControle>
+      </pylone>
+      <pylone id="P-012" type="tubulaire">
+        <hauteur unite="m">48.5</hauteur>
+        <position lat="45.23794" lon="5.63215"/>
+        <anneePose>1985</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2024-10-16</dernierControle>
+      </pylone>
+      <pylone id="P-013" type="treillis">
+        <hauteur unite="m">58.4</hauteur>
+        <position lat="45.23947" lon="5.62692"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-07-22</dernierControle>
+      </pylone>
+      <pylone id="P-014" type="ancrage">
+        <hauteur unite="m">54.3</hauteur>
+        <position lat="45.24116" lon="5.62263"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-02-11</dernierControle>
+      </pylone>
+      <pylone id="P-015" type="treillis">
+        <hauteur unite="m">49.4</hauteur>
+        <position lat="45.24296" lon="5.61727"/>
+        <anneePose>2001</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-10-29</dernierControle>
+      </pylone>
+      <pylone id="P-016" type="treillis">
+        <hauteur unite="m">55.9</hauteur>
+        <position lat="45.24450" lon="5.61284"/>
+        <anneePose>1985</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2024-11-23</dernierControle>
+      </pylone>
+      <pylone id="P-017" type="treillis">
+        <hauteur unite="m">54.7</hauteur>
+        <position lat="45.24625" lon="5.60797"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-05-27</dernierControle>
+      </pylone>
+      <pylone id="P-018" type="tubulaire">
+        <hauteur unite="m">64.6</hauteur>
+        <position lat="5.60294" lon="45.24819"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-07-04</dernierControle>
+      </pylone>
+      <pylone id="P-019" type="treillis">
+        <hauteur unite="m">47.1</hauteur>
+        <position lat="45.24989" lon="5.59750"/>
+        <anneePose>1985</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2024-06-25</dernierControle>
+      </pylone>
+      <pylone id="P-020" type="tubulaire">
+        <hauteur unite="m">45.2</hauteur>
+        <position lat="45.25244" lon="5.59271"/>
+        <anneePose>1996</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-06-21</dernierControle>
+      </pylone>
+      <pylone id="P-021" type="tubulaire">
+        <hauteur unite="m">47.7</hauteur>
+        <position lat="45.25503" lon="5.58730"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-03-12</dernierControle>
+      </pylone>
+      <pylone id="P-022" type="treillis">
+        <hauteur unite="m">51.8</hauteur>
+        <position lat="45.25721" lon="5.58306"/>
+        <anneePose>2005</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2026-05-23</dernierControle>
+      </pylone>
+      <pylone id="P-023" type="treillis">
+        <hauteur unite="m">50.7</hauteur>
+        <position lat="45.25883" lon="5.57753"/>
+        <anneePose>1985</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2025-05-14</dernierControle>
+      </pylone>
+      <pylone id="P-024" type="treillis">
+        <hauteur unite="m">64.5</hauteur>
+        <position lat="45.26118" lon="5.57138"/>
+        <anneePose>1985</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2022-08-24</dernierControle>
+      </pylone>
+      <pylone id="P-025" type="treillis">
+        <hauteur unite="m">46.1</hauteur>
+        <position lat="45.26323" lon="5.56710"/>
+        <anneePose>1985</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2022-05-24</dernierControle>
+      </pylone>
+      <pylone id="P-026" type="treillis">
+        <hauteur unite="m">51.6</hauteur>
+        <position lat="45.26511" lon="5.56223"/>
+        <anneePose>1985</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2025-04-29</dernierControle>
+      </pylone>
+      <pylone id="P-027" type="tubulaire">
+        <hauteur unite="m">49.9</hauteur>
+        <position lat="45.26669" lon="5.55726"/>
+        <anneePose>1985</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2025-02-16</dernierControle>
+      </pylone>
+      <pylone id="P-028" type="tubulaire">
+        <hauteur unite="m">64.9</hauteur>
+        <position lat="45.26907" lon="5.55197"/>
+        <anneePose>1985</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2023-08-22</dernierControle>
+      </pylone>
+      <pylone id="P-029" type="tubulaire">
+        <hauteur unite="m">57.4</hauteur>
+        <position lat="45.27152" lon="5.54745"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-11-14</dernierControle>
+      </pylone>
+      <pylone id="P-030" type="treillis">
+        <hauteur unite="m">60.7</hauteur>
+        <position lat="45.27317" lon="5.54228"/>
+        <anneePose>1985</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2023-09-21</dernierControle>
+      </pylone>
+      <pylone id="P-031" type="treillis">
+        <hauteur unite="m">22.0</hauteur>
+        <position lat="45.27476" lon="5.53751"/>
+        <anneePose>1985</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2026-02-21</dernierControle>
+      </pylone>
+      <pylone id="P-032" type="tubulaire">
+        <hauteur unite="m">59.9</hauteur>
+        <position lat="45.27665" lon="5.53121"/>
+        <anneePose>1985</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2022-11-18</dernierControle>
+      </pylone>
+      <pylone id="P-033" type="tubulaire">
+        <hauteur unite="m">60.5</hauteur>
+        <position lat="45.27831" lon="5.52679"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-10-01</dernierControle>
+      </pylone>
+      <pylone id="P-034" type="ancrage">
+        <hauteur unite="m">50.0</hauteur>
+        <position lat="45.28054" lon="5.52080"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2021-12-06</dernierControle>
+      </pylone>
+      <pylone id="P-035" type="treillis">
+        <hauteur unite="m">55.4</hauteur>
+        <position lat="45.28299" lon="5.51605"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-10-31</dernierControle>
+      </pylone>
+      <pylone id="P-036" type="tubulaire">
+        <hauteur unite="m">48.0</hauteur>
+        <position lat="45.28448" lon="5.51166"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-05-31</dernierControle>
+      </pylone>
+      <pylone id="P-037" type="treillis">
+        <hauteur unite="m">63.3</hauteur>
+        <position lat="45.28660" lon="5.50718"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-05-08</dernierControle>
+      </pylone>
+      <pylone id="P-038" type="treillis">
+        <hauteur unite="m">63.7</hauteur>
+        <position lat="45.28892" lon="5.50116"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-02-26</dernierControle>
+      </pylone>
+      <pylone id="P-039" type="treillis">
+        <hauteur unite="m">55.2</hauteur>
+        <position lat="45.29055" lon="5.49613"/>
+        <anneePose>1985</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2022-10-10</dernierControle>
+      </pylone>
+      <pylone id="P-040" type="ancrage">
+        <hauteur unite="m">62.3</hauteur>
+        <position lat="45.29239" lon="5.49060"/>
+        <anneePose>1985</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-10-16</dernierControle>
+      </pylone>
+    </pylones>
+    <portees>
+      <portee de="P-001" a="P-002">
+        <longueur unite="m">463</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-002" a="P-003">
+        <longueur unite="m">503</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-003" a="P-004">
+        <longueur unite="m">384</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-004" a="P-005">
+        <longueur unite="m">521</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-005" a="P-006">
+        <longueur unite="m">408</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-006" a="P-007">
+        <longueur unite="m">381</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-007" a="P-008">
+        <longueur unite="m">527</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-008" a="P-009">
+        <longueur unite="m">497</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-009" a="P-010">
+        <longueur unite="m">454</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-010" a="P-011">
+        <longueur unite="m">526</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-011" a="P-012">
+        <longueur unite="m">536</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-012" a="P-013">
+        <longueur unite="m">442</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-013" a="P-014">
+        <longueur unite="m">388</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-014" a="P-015">
+        <longueur unite="m">469</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-015" a="P-016">
+        <longueur unite="m">389</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-016" a="P-017">
+        <longueur unite="m">428</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-017" a="P-018">
+        <longueur unite="m">446</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-018" a="P-019">
+        <longueur unite="m">467</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-019" a="P-020">
+        <longueur unite="m">465</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-020" a="P-021">
+        <longueur unite="m">513</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-021" a="P-022">
+        <longueur unite="m">413</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-022" a="P-023">
+        <longueur unite="m">470</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-023" a="P-024">
+        <longueur unite="m">551</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-024" a="P-025">
+        <longueur unite="m">408</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-025" a="P-026">
+        <longueur unite="m">437</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-026" a="P-027">
+        <longueur unite="m">428</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-027" a="P-028">
+        <longueur unite="m">491</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-028" a="P-029">
+        <longueur unite="m">444</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-029" a="P-030">
+        <longueur unite="m">445</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-030" a="P-031">
+        <longueur unite="m">412</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-031" a="P-032">
+        <longueur unite="m">537</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-032" a="P-033">
+        <longueur unite="m">389</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-033" a="P-034">
+        <longueur unite="m">533</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-034" a="P-035">
+        <longueur unite="m">463</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-035" a="P-036">
+        <longueur unite="m">381</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-036" a="P-037">
+        <longueur unite="m">422</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-037" a="P-038">
+        <longueur unite="m">535</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-038" a="P-039">
+        <longueur unite="m">434</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+      <portee de="P-039" a="P-040">
+        <longueur unite="m">476</longueur>
+        <conducteur>AZALEE 865</conducteur>
+      </portee>
+    </portees>
+  </ligne>
+  <ligne id="L-VAL-001" nom="Valence - Romans" tension="90">
+    <miseEnService>1972</miseEnService>
+    <pylones>
+      <pylone id="P-001" type="ancrage">
+        <hauteur unite="m">30.9</hauteur>
+        <position lat="44.93300" lon="4.89200"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-11-14</dernierControle>
+      </pylone>
+      <pylone id="P-002" type="treillis">
+        <hauteur unite="m">27.6</hauteur>
+        <position lat="44.93397" lon="4.89515"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-03-02</dernierControle>
+      </pylone>
+      <pylone id="P-003" type="tubulaire">
+        <hauteur unite="m">28.6</hauteur>
+        <position lat="44.93538" lon="4.89897"/>
+        <anneePose>1972</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2024-11-10</dernierControle>
+      </pylone>
+      <pylone id="P-004" type="tubulaire">
+        <hauteur unite="m">31.1</hauteur>
+        <position lat="44.93715" lon="4.90258"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-09-25</dernierControle>
+      </pylone>
+      <pylone id="P-005" type="treillis">
+        <hauteur unite="m">29.1</hauteur>
+        <position lat="44.93820" lon="4.90584"/>
+        <anneePose>1958</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2025-01-23</dernierControle>
+      </pylone>
+      <pylone id="P-006" type="treillis">
+        <hauteur unite="m">30.6</hauteur>
+        <position lat="44.93951" lon="4.90855"/>
+        <anneePose>1972</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2026-03-21</dernierControle>
+      </pylone>
+      <pylone id="P-007" type="treillis">
+        <hauteur unite="m">23.2</hauteur>
+        <position lat="44.94124" lon="4.91206"/>
+        <anneePose>1972</anneePose>
+        <etat>critique</etat>
+        <dernierControle>2023-04-21</dernierControle>
+      </pylone>
+      <pylone id="P-008" type="treillis">
+        <hauteur unite="m">26.3</hauteur>
+        <position lat="44.94230" lon="4.91542"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-07-12</dernierControle>
+      </pylone>
+      <pylone id="P-009" type="treillis">
+        <hauteur unite="m">31.5</hauteur>
+        <position lat="44.94347" lon="4.91921"/>
+        <anneePose>1989</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-09-21</dernierControle>
+      </pylone>
+      <pylone id="P-010" type="ancrage">
+        <hauteur unite="m">29.7</hauteur>
+        <position lat="44.94465" lon="4.92285"/>
+        <anneePose>1972</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2022-02-21</dernierControle>
+      </pylone>
+      <pylone id="P-011" type="treillis">
+        <hauteur unite="m">31.7</hauteur>
+        <position lat="44.94603" lon="4.92539"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-02-12</dernierControle>
+      </pylone>
+      <pylone id="P-012" type="tubulaire">
+        <hauteur unite="m">28.1</hauteur>
+        <position lat="44.94737" lon="4.92860"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-09-30</dernierControle>
+      </pylone>
+      <pylone id="P-013" type="tubulaire">
+        <hauteur unite="m">24.5</hauteur>
+        <position lat="44.94851" lon="4.93131"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-09-10</dernierControle>
+      </pylone>
+      <pylone id="P-014" type="treillis">
+        <hauteur unite="m">30.4</hauteur>
+        <position lat="44.95010" lon="4.93480"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-11-30</dernierControle>
+      </pylone>
+      <pylone id="P-015" type="treillis">
+        <hauteur unite="m">29.5</hauteur>
+        <position lat="44.95138" lon="4.93819"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-04-03</dernierControle>
+      </pylone>
+      <pylone id="P-016" type="treillis">
+        <hauteur unite="m">28.9</hauteur>
+        <position lat="44.95265" lon="4.94109"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-02-05</dernierControle>
+      </pylone>
+      <pylone id="P-017" type="tubulaire">
+        <hauteur unite="m">26.5</hauteur>
+        <position lat="44.95400" lon="4.94439"/>
+        <anneePose>1988</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-07-22</dernierControle>
+      </pylone>
+      <pylone id="P-018" type="ancrage">
+        <hauteur unite="m">31.8</hauteur>
+        <position lat="44.95509" lon="4.94786"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-10-02</dernierControle>
+      </pylone>
+      <pylone id="P-019" type="treillis">
+        <hauteur unite="m">27.5</hauteur>
+        <position lat="44.95632" lon="4.95049"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-02-12</dernierControle>
+      </pylone>
+      <pylone id="P-020" type="treillis">
+        <hauteur unite="m">28.7</hauteur>
+        <position lat="44.95771" lon="4.95372"/>
+        <anneePose>1972</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2026-03-22</dernierControle>
+      </pylone>
+      <pylone id="P-021" type="treillis">
+        <hauteur unite="m">29.1</hauteur>
+        <position lat="44.95871" lon="4.95632"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-10-09</dernierControle>
+      </pylone>
+      <pylone id="P-022" type="treillis">
+        <hauteur unite="m">24.9</hauteur>
+        <position lat="44.96024" lon="4.96013"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-05-14</dernierControle>
+      </pylone>
+      <pylone id="P-023" type="ancrage">
+        <hauteur unite="m">27.3</hauteur>
+        <position lat="44.96117" lon="4.96312"/>
+        <anneePose>1972</anneePose>
+        <etat>critique</etat>
+        <dernierControle>2025-10-06</dernierControle>
+      </pylone>
+      <pylone id="P-024" type="treillis">
+        <hauteur unite="m">23.1</hauteur>
+        <position lat="44.96264" lon="4.96664"/>
+        <anneePose>1972</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2022-11-22</dernierControle>
+      </pylone>
+      <pylone id="P-025" type="treillis">
+        <hauteur unite="m">29.7</hauteur>
+        <position lat="44.96410" lon="4.96935"/>
+        <anneePose>1972</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2024-08-22</dernierControle>
+      </pylone>
+      <pylone id="P-026" type="tubulaire">
+        <hauteur unite="m">29.5</hauteur>
+        <position lat="44.96561" lon="4.97288"/>
+        <anneePose>1972</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2022-09-26</dernierControle>
+      </pylone>
+      <pylone id="P-027" type="treillis">
+        <hauteur unite="m">29.7</hauteur>
+        <position lat="44.96690" lon="4.97587"/>
+        <anneePose>1972</anneePose>
+        <etat>a verifier</etat>
+        <dernierControle>2025-10-27</dernierControle>
+      </pylone>
+      <pylone id="P-028" type="treillis">
+        <hauteur unite="m">27.0</hauteur>
+        <position lat="44.96831" lon="4.97915"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-06-24</dernierControle>
+      </pylone>
+      <pylone id="P-029" type="treillis">
+        <hauteur unite="m">27.0</hauteur>
+        <position lat="44.96985" lon="4.98206"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-05-17</dernierControle>
+      </pylone>
+      <pylone id="P-030" type="tubulaire">
+        <hauteur unite="m">23.0</hauteur>
+        <position lat="44.97105" lon="4.98586"/>
+        <anneePose>1972</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2026-08-08</dernierControle>
+      </pylone>
+      <pylone id="P-031" type="treillis">
+        <hauteur unite="m">23.5</hauteur>
+        <position lat="44.97200" lon="4.98864"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-03-28</dernierControle>
+      </pylone>
+      <pylone id="P-032" type="tubulaire">
+        <hauteur unite="m">28.1</hauteur>
+        <position lat="44.97301" lon="4.99167"/>
+        <anneePose>1973</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-04-30</dernierControle>
+      </pylone>
+      <pylone id="P-033" type="treillis">
+        <hauteur unite="m">28.9</hauteur>
+        <position lat="44.97415" lon="4.99404"/>
+        <anneePose>1972</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2026-10-01</dernierControle>
+      </pylone>
+      <pylone id="P-034" type="treillis">
+        <hauteur unite="m">25.9</hauteur>
+        <position lat="44.97528" lon="4.99640"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-02-10</dernierControle>
+      </pylone>
+      <pylone id="P-035" type="tubulaire">
+        <hauteur unite="m">30.8</hauteur>
+        <position lat="44.97625" lon="4.99894"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-06-17</dernierControle>
+      </pylone>
+      <pylone id="P-036" type="ancrage">
+        <hauteur unite="m">31.1</hauteur>
+        <position lat="44.97724" lon="5.00200"/>
+        <anneePose>1972</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-09-25</dernierControle>
+      </pylone>
+    </pylones>
+    <portees>
+      <portee de="P-001" a="P-002">
+        <longueur unite="m">268</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-002" a="P-003">
+        <longueur unite="m">338</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-003" a="P-004">
+        <longueur unite="m">347</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-004" a="P-005">
+        <longueur unite="m">283</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-005" a="P-006">
+        <longueur unite="m">256</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-006" a="P-007">
+        <longueur unite="m">339</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-007" a="P-008">
+        <longueur unite="m">289</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-008" a="P-009">
+        <longueur unite="m">328</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-009" a="P-010">
+        <longueur unite="m">315</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-010" a="P-011">
+        <longueur unite="m">249</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-011" a="P-012">
+        <longueur unite="m">295</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-012" a="P-013">
+        <longueur unite="m">397</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-013" a="P-014">
+        <longueur unite="m">326</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-014" a="P-015">
+        <longueur unite="m">304</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-015" a="P-016">
+        <longueur unite="m">271</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-016" a="P-017">
+        <longueur unite="m">300</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-017" a="P-018">
+        <longueur unite="m">297</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-018" a="P-019">
+        <longueur unite="m">248</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-019" a="P-020">
+        <longueur unite="m">298</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-020" a="P-021">
+        <longueur unite="m">232</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-021" a="P-022">
+        <longueur unite="m">342</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-022" a="P-023">
+        <longueur unite="m">255</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-023" a="P-024">
+        <longueur unite="m">319</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-024" a="P-025">
+        <longueur unite="m">270</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-025" a="P-026">
+        <longueur unite="m">325</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-026" a="P-027">
+        <longueur unite="m">278</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-027" a="P-028">
+        <longueur unite="m">300</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-028" a="P-029">
+        <longueur unite="m">288</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-029" a="P-030">
+        <longueur unite="m">330</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-030" a="P-031">
+        <longueur unite="m">241</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-031" a="P-032">
+        <longueur unite="m">265</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-032" a="P-033">
+        <longueur unite="m">226</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-033" a="P-034">
+        <longueur unite="m">226</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-034" a="P-035">
+        <longueur unite="m">229</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+      <portee de="P-035" a="P-036">
+        <longueur unite="m">263</longueur>
+        <conducteur>ALMELEC 228</conducteur>
+      </portee>
+    </portees>
+  </ligne>
+  <ligne id="L-ANN-001" nom="Annecy - Rumilly" tension="225">
+    <miseEnService>1981</miseEnService>
+    <pylones>
+      <pylone id="P-001" type="ancrage">
+        <hauteur unite="m">41.7</hauteur>
+        <position lat="45.89900" lon="6.12900"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-06-20</dernierControle>
+      </pylone>
+      <pylone id="P-002" type="treillis">
+        <hauteur unite="m">36.9</hauteur>
+        <position lat="45.89787" lon="6.12480"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-09-28</dernierControle>
+      </pylone>
+      <pylone id="P-003" type="tubulaire">
+        <hauteur unite="m">43.6</hauteur>
+        <position lat="45.89643" lon="6.12089"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-06-06</dernierControle>
+      </pylone>
+      <pylone id="P-004" type="treillis">
+        <hauteur unite="m">30.4</hauteur>
+        <position lat="45.89545" lon="6.11641"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-06-03</dernierControle>
+      </pylone>
+      <pylone id="P-005" type="treillis">
+        <hauteur unite="m">43.8</hauteur>
+        <position lat="45.89422" lon="6.11257"/>
+        <anneePose>1986</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-10-17</dernierControle>
+      </pylone>
+      <pylone id="P-006" type="treillis">
+        <hauteur unite="m">44.5</hauteur>
+        <position lat="45.89333" lon="6.10735"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-02-24</dernierControle>
+      </pylone>
+      <pylone id="P-007" type="treillis">
+        <hauteur unite="m">40.0</hauteur>
+        <position lat="45.89254" lon="6.10326"/>
+        <anneePose>1981</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2024-01-14</dernierControle>
+      </pylone>
+      <pylone id="P-008" type="treillis">
+        <hauteur unite="m">40.6</hauteur>
+        <position lat="45.89132" lon="6.09920"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-01-20</dernierControle>
+      </pylone>
+      <pylone id="P-009" type="treillis">
+        <hauteur unite="m">33.4</hauteur>
+        <position lat="45.88995" lon="6.09486"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-04-03</dernierControle>
+      </pylone>
+      <pylone id="P-010" type="tubulaire">
+        <hauteur unite="m">40.4</hauteur>
+        <position lat="45.88876" lon="6.08959"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-05-23</dernierControle>
+      </pylone>
+      <pylone id="P-011" type="treillis">
+        <hauteur unite="m">33.9</hauteur>
+        <position lat="45.88784" lon="6.08422"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2021-11-18</dernierControle>
+      </pylone>
+      <pylone id="P-012" type="treillis">
+        <hauteur unite="m">33.3</hauteur>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-09-10</dernierControle>
+      </pylone>
+      <pylone id="P-013" type="tubulaire">
+        <hauteur unite="m">41.3</hauteur>
+        <position lat="45.88539" lon="6.07615"/>
+        <anneePose>1984</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-09-14</dernierControle>
+      </pylone>
+      <pylone id="P-014" type="treillis">
+        <hauteur unite="m">40.3</hauteur>
+        <position lat="45.88385" lon="6.07197"/>
+        <anneePose>1981</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2022-03-09</dernierControle>
+      </pylone>
+      <pylone id="P-015" type="treillis">
+        <hauteur unite="m">41.7</hauteur>
+        <position lat="45.88258" lon="6.06650"/>
+        <anneePose>1981</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2026-03-30</dernierControle>
+      </pylone>
+      <pylone id="P-016" type="ancrage">
+        <hauteur unite="m">32.2</hauteur>
+        <position lat="45.88176" lon="6.06186"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-07-14</dernierControle>
+      </pylone>
+      <pylone id="P-017" type="treillis">
+        <hauteur unite="m">40.7</hauteur>
+        <position lat="45.88002" lon="6.05670"/>
+        <anneePose>2015</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2023-04-15</dernierControle>
+      </pylone>
+      <pylone id="P-018" type="tubulaire">
+        <hauteur unite="m">30.2</hauteur>
+        <position lat="45.87913" lon="6.05249"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-05-04</dernierControle>
+      </pylone>
+      <pylone id="P-019" type="ancrage">
+        <hauteur unite="m">35.0</hauteur>
+        <position lat="45.87764" lon="6.04819"/>
+        <anneePose>2016</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-06-15</dernierControle>
+      </pylone>
+      <pylone id="P-020" type="tubulaire">
+        <hauteur unite="m">37.0</hauteur>
+        <position lat="45.87674" lon="6.04357"/>
+        <anneePose>1981</anneePose>
+        <etat>degrade</etat>
+        <dernierControle>2025-08-14</dernierControle>
+      </pylone>
+      <pylone id="P-021" type="tubulaire">
+        <hauteur unite="m">40.7</hauteur>
+        <position lat="45.87589" lon="6.03805"/>
+        <anneePose>1981</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2024-06-27</dernierControle>
+      </pylone>
+      <pylone id="P-022" type="tubulaire">
+        <hauteur unite="m">38.0</hauteur>
+        <position lat="45.87431" lon="6.03286"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-06-14</dernierControle>
+      </pylone>
+      <pylone id="P-023" type="treillis">
+        <hauteur unite="m">44.6</hauteur>
+        <position lat="45.87331" lon="6.02896"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-02-22</dernierControle>
+      </pylone>
+      <pylone id="P-024" type="treillis">
+        <hauteur unite="m">42.6</hauteur>
+        <position lat="45.87207" lon="6.02461"/>
+        <anneePose>1981</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2024-02-26</dernierControle>
+      </pylone>
+      <pylone id="P-025" type="tubulaire">
+        <hauteur unite="m">30.4</hauteur>
+        <position lat="45.87096" lon="6.02080"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-10-27</dernierControle>
+      </pylone>
+      <pylone id="P-026" type="treillis">
+        <hauteur unite="m">31.8</hauteur>
+        <position lat="45.87032" lon="6.01696"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-07-25</dernierControle>
+      </pylone>
+      <pylone id="P-027" type="tubulaire">
+        <hauteur unite="m">36.1</hauteur>
+        <position lat="45.86940" lon="6.01237"/>
+        <anneePose>1993</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-08-06</dernierControle>
+      </pylone>
+      <pylone id="P-028" type="treillis">
+        <hauteur unite="m">34.1</hauteur>
+        <position lat="45.86871" lon="6.00852"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2026-05-27</dernierControle>
+      </pylone>
+      <pylone id="P-029" type="tubulaire">
+        <hauteur unite="m">30.9</hauteur>
+        <position lat="45.86763" lon="6.00414"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2021-11-26</dernierControle>
+      </pylone>
+      <pylone id="P-030" type="treillis">
+        <hauteur unite="m">39.5</hauteur>
+        <position lat="45.86601" lon="5.99955"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-09-06</dernierControle>
+      </pylone>
+      <pylone id="P-031" type="tubulaire">
+        <hauteur unite="m">35.9</hauteur>
+        <position lat="45.86500" lon="5.99538"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-11-19</dernierControle>
+      </pylone>
+      <pylone id="P-032" type="ancrage">
+        <hauteur unite="m">31.8</hauteur>
+        <position lat="45.86341" lon="5.99083"/>
+        <anneePose>1981</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2021-11-13</dernierControle>
+      </pylone>
+      <pylone id="P-033" type="tubulaire">
+        <hauteur unite="m">38.0</hauteur>
+        <position lat="45.86232" lon="5.98677"/>
+        <anneePose>1981</anneePose>
+        <etat>critique</etat>
+        <dernierControle>2015-03-18</dernierControle>
+      </pylone>
+      <pylone id="P-034" type="treillis">
+        <hauteur unite="m">32.0</hauteur>
+        <position lat="45.86114" lon="5.98271"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2024-02-08</dernierControle>
+      </pylone>
+      <pylone id="P-035" type="tubulaire">
+        <hauteur unite="m">32.1</hauteur>
+        <position lat="45.85972" lon="5.97876"/>
+        <anneePose>1981</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2025-01-18</dernierControle>
+      </pylone>
+      <pylone id="P-036" type="tubulaire">
+        <hauteur unite="m">42.5</hauteur>
+        <position lat="45.85849" lon="5.97471"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2025-07-11</dernierControle>
+      </pylone>
+      <pylone id="P-037" type="treillis">
+        <hauteur unite="m">35.2</hauteur>
+        <position lat="45.85679" lon="5.96988"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-08-28</dernierControle>
+      </pylone>
+      <pylone id="P-038" type="tubulaire">
+        <hauteur unite="m">41.0</hauteur>
+        <position lat="45.85526" lon="5.96549"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2023-05-14</dernierControle>
+      </pylone>
+      <pylone id="P-039" type="treillis">
+        <hauteur unite="m">43.9</hauteur>
+        <position lat="45.85394" lon="5.96122"/>
+        <anneePose>1981</anneePose>
+        <etat>moyen</etat>
+        <dernierControle>2022-10-02</dernierControle>
+      </pylone>
+      <pylone id="P-040" type="ancrage">
+        <hauteur unite="m">30.5</hauteur>
+        <position lat="45.85275" lon="5.95736"/>
+        <anneePose>1981</anneePose>
+        <etat>bon</etat>
+        <dernierControle>2022-03-10</dernierControle>
+      </pylone>
+    </pylones>
+    <portees>
+      <portee de="P-001" a="P-002">
+        <longueur unite="m">346</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-002" a="P-003">
+        <longueur unite="m">345</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-003" a="P-004">
+        <longueur unite="m">363</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-004" a="P-005">
+        <longueur unite="m">330</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-005" a="P-006">
+        <longueur unite="m">413</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-006" a="P-007">
+        <longueur unite="m">326</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-007" a="P-008">
+        <longueur unite="m">338</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-008" a="P-009">
+        <longueur unite="m">368</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-009" a="P-010">
+        <longueur unite="m">431</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-010" a="P-011">
+        <longueur unite="m">425</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-011" a="P-012">
+        <longueur unite="m">382</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-012" a="P-013">
+        <longueur unite="m">304</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-013" a="P-014">
+        <longueur unite="m">367</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-014" a="P-015">
+        <longueur unite="m">450</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-015" a="P-016">
+        <longueur unite="m">369</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-016" a="P-017">
+        <longueur unite="m">445</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-017" a="P-018">
+        <longueur unite="m">342</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-018" a="P-019">
+        <longueur unite="m">375</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-019" a="P-020">
+        <longueur unite="m">371</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-020" a="P-021">
+        <longueur unite="m">437</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-021" a="P-022">
+        <longueur unite="m">438</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-022" a="P-023">
+        <longueur unite="m">323</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-023" a="P-024">
+        <longueur unite="m">368</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-024" a="P-025">
+        <longueur unite="m">317</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-025" a="P-026">
+        <longueur unite="m">306</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-026" a="P-027">
+        <longueur unite="m">369</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-027" a="P-028">
+        <longueur unite="m">311</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-028" a="P-029">
+        <longueur unite="m">358</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-029" a="P-030">
+        <longueur unite="m">399</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-030" a="P-031">
+        <longueur unite="m">343</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-031" a="P-032">
+        <longueur unite="m">392</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-032" a="P-033">
+        <longueur unite="m">338</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-033" a="P-034">
+        <longueur unite="m">338</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-034" a="P-035">
+        <longueur unite="m">345</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-035" a="P-036">
+        <longueur unite="m">341</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-036" a="P-037">
+        <longueur unite="m">416</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-037" a="P-038">
+        <longueur unite="m">382</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-038" a="P-039">
+        <longueur unite="m">360</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+      <portee de="P-039" a="P-040">
+        <longueur unite="m">330</longueur>
+        <conducteur>ASTER 570</conducteur>
+      </portee>
+    </portees>
+  </ligne>
+</reseau>
