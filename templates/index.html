@@ -13,9 +13,9 @@
     </label>
     <button type="submit" class="bouton">Analyser</button>
   </form>
-  <form action="{{ url_for('lancer_analyse') }}" method="post">
+  <form action="{{ url_for('lancer_analyse') }}" method="post" class="demo">
     <input type="hidden" name="exemple" value="1">
-    <button type="submit" class="lien">ou essayer avec le jeu de données d'exemple (5 lignes, 196 pylônes)</button>
+    <button type="submit" class="bouton secondaire">Tester avec le jeu de données d'exemple</button>
   </form>
 </section>
 

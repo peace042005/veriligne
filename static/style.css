@@ -54,6 +54,7 @@ h2 { font-size: 1.1rem; margin: 0 0 16px; }
 .depot input { display: none; }
 
 .bouton {
+  font-family: inherit;
   display: inline-block; background: var(--primaire); color: #fff; border: none; border-radius: 8px;
   padding: 11px 20px; font-size: .95rem; font-weight: 600; cursor: pointer; text-decoration: none;
 }
@@ -115,3 +116,7 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: .85em; backgro
 
 /* Identifiants de ligne et d'objet sur une seule ligne */
 #table-anomalies td:nth-child(3), #table-anomalies td:nth-child(4) { white-space: nowrap; }
+
+/* Bouton de démonstration sur la page d'accueil */
+.demo { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 4px; }
+.aide { color: var(--doux); font-size: .88rem; }
